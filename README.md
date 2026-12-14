@@ -1,5 +1,8 @@
 # Hermes: AI Service Desk Agent for GLPI
 
+<img width="1908" height="883" alt="Screenshot 2026-12-14 102203" src="https://github.com/user-attachments/assets/9b93e5d0-19f7-47aa-a73c-0bf3e8be8045" />
+
+
 Hermes automates first-line IT support on top of [GLPI](https://glpi-project.org/). It reads every new ticket, categorises and prioritises it, routes it to the right team and technician, replies to the requester, and solves it outright when the Knowledge Base already holds the fix. Employees can also chat with Hermes, which diagnoses the issue and only involves a technician when one is needed.
 
 > **Status:** proof of concept, running against a local GLPI 10.0.27 instance on test data. See [Production readiness](#production-readiness) for what remains before real employee data is used.
